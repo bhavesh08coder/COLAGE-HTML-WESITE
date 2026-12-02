@@ -1,0 +1,425 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PVG College Nashik</title>
+
+    <style>
+
+        /* General Styling */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #F2F5F3;
+            color: #333333;
+        }
+
+        /* Header Image */
+        header {
+            background-color: white;
+            background-image: url("https://www.pvgcoenashik.org/wp-content/uploads/2026/08/pvgcoenashik-logo-v2-600x113.png");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: contain;
+            width: 100%;
+            height: 150px;
+            padding: 0;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #193F40;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a, .dropbtn {
+            color: white;
+            text-decoration: none;
+            padding: 12px 15px;
+            font-size: 15px;
+            border: none;
+            background: none;
+            cursor: pointer;
+            font-family: Arial, sans-serif;
+        }
+
+        nav a:hover, .dropbtn:hover {
+            background-color: #397D78;
+        }
+
+        /* Dropdown Menu */
+        .dropdown {
+            display: inline-block;
+            position: relative;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: white;
+            min-width: 190px;
+            text-align: left;
+            z-index: 10;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+        }
+
+        .dropdown-content a {
+            display: block;
+            color: #333333;
+            padding: 10px;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #E5EFEC;
+        }
+
+        .dropdown:hover .dropdown-content,
+        .dropdown:focus-within .dropdown-content {
+            display: block;
+        }
+
+        /* Main Content */
+        main {
+            width: 90%;
+            margin: 20px auto;
+        }
+
+        section {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border: 1px solid #dddddd;
+        }
+
+        h2 {
+            color: #245B5B;
+            border-bottom: 1px solid #cccccc;
+            padding-bottom: 8px;
+        }
+
+        h3 {
+            color: #397D78;
+        }
+
+        p, li {
+            line-height: 1.6;
+            font-size: 15px;
+        }
+
+        /* Main Image */
+        .main-photo {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            margin-top: 10px;
+        }
+
+        /* Campus Gallery */
+        .gallery {
+            text-align: center;
+        }
+
+        .gallery img {
+            width: 48%;
+            height: 200px;
+            object-fit: cover;
+            margin: 5px;
+        }
+
+        /* Official Website Link */
+        .explore-link {
+            display: inline-block;
+            background-color: #245B5B;
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            margin-top: 10px;
+        }
+
+        .explore-link:hover {
+            background-color: #397D78;
+        }
+
+        /* Contact */
+        .contact-box {
+            background-color: #F2F5F3;
+            padding: 15px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #193F40;
+            color: white;
+            text-align: center;
+            padding: 12px;
+        }
+
+        /* Mobile View */
+        @media (max-width: 600px) {
+
+            header {
+                height: 100px;
+                background-size: contain;
+            }
+
+            nav {
+                padding: 8px 4px;
+            }
+
+            nav a, .dropbtn {
+                display: inline-block;
+                padding: 10px 7px;
+                font-size: 14px;
+            }
+
+            .dropdown-content {
+                left: auto;
+                right: 0;
+            }
+
+            .gallery img {
+                width: 100%;
+                height: auto;
+                margin: 5px 0;
+            }
+
+            main {
+                width: 94%;
+            }
+
+            section {
+                padding: 15px;
+            }
+
+            .main-photo {
+                height: 220px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="home"></header>
+
+    <!-- Navigation Bar -->
+    <nav>
+
+        <a href="#home">Home</a>
+
+        <!-- About Dropdown -->
+        <div class="dropdown">
+            <button class="dropbtn">About &#9662;</button>
+
+            <div class="dropdown-content">
+                <a href="#about">College Introduction</a>
+                <a href="#vision">Our Vision</a>
+            </div>
+        </div>
+
+        <!-- Courses Dropdown -->
+        <div class="dropdown">
+            <button class="dropbtn">Courses &#9662;</button>
+
+            <div class="dropdown-content">
+                <a href="#courses">All Courses</a>
+                <a href="#computer">Computer Engineering</a>
+                <a href="#it">Information Technology</a>
+                <a href="#aids">AI and Data Science</a>
+                <a href="#mechanical">Mechanical Engineering</a>
+                <a href="#entc">Electronics and Telecommunication</a>
+                <a href="#civil">Civil Engineering</a>
+            </div>
+        </div>
+
+        <!-- Campus Dropdown -->
+        <div class="dropdown">
+            <button class="dropbtn">Campus &#9662;</button>
+
+            <div class="dropdown-content">
+                <a href="#campus">Campus Photos</a>
+                <a href="#facilities">Facilities</a>
+            </div>
+        </div>
+
+        <!-- Contact Dropdown -->
+        <div class="dropdown">
+            <button class="dropbtn">Contact &#9662;</button>
+
+            <div class="dropdown-content">
+                <a href="#contact">College Information</a>
+
+                <a href="https://www.pvgcoenashik.org/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Official Website
+                </a>
+            </div>
+        </div>
+
+    </nav>
+
+    <main>
+
+        <!-- Home Section -->
+        <section id="welcome">
+
+            <h2>Welcome to PVG Nashik</h2>
+
+            <p>
+                Welcome to PVG College Nashik. This website gives
+                a short introduction to the college, its courses
+                and campus facilities.
+            </p>
+
+            <img
+                src="https://www.pvgcoenashik.org/wp-content/uploads/2019/04/pvgcoenashik-slide-01.jpg "
+                alt="PVG College Campus"
+                class="main-photo">
+
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+
+            <h2>About the College</h2>
+
+            <p>
+                Pune Vidyarthi Griha's College of Engineering is
+                located in Nashik, Maharashtra. The college provides
+                engineering education in different technical fields.
+                Students get opportunities to improve their knowledge
+                through classroom learning and practical activities.
+            </p>
+
+            <h3 id="vision">Our Vision</h3>
+
+            <p>
+                To provide quality education and encourage students
+                to develop knowledge, skills and a responsible attitude.
+            </p>
+
+            <a class="explore-link"
+               href="https://www.pvgcoenashik.org/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Visit Official Website
+            </a>
+
+        </section>
+
+        <!-- Courses Section -->
+        <section id="courses">
+
+            <h2>Engineering Courses</h2>
+
+            <p>
+                The college has different engineering fields.
+                Some of the branches are given below.
+            </p>
+
+            <h3 id="computer">Computer Engineering</h3>
+            <p>Study of computers, programming and software development.</p>
+
+            <h3 id="it">Information Technology</h3>
+            <p>Study of computer networks and information systems.</p>
+
+            <h3 id="aids">AI and Data Science</h3>
+            <p>Learning about artificial intelligence and data analysis.</p>
+
+            <h3 id="mechanical">Mechanical Engineering</h3>
+            <p>Study of machines, design and manufacturing.</p>
+
+            <h3 id="entc">Electronics and Telecommunication</h3>
+            <p>Study of electronic devices and communication systems.</p>
+
+            <h3 id="civil">Civil Engineering</h3>
+            <p>Study of construction and infrastructure.</p>
+
+        </section>
+
+        <!-- Campus Section -->
+        <section id="campus">
+
+            <h2>Campus Life</h2>
+
+            <p>
+                College life includes classroom learning, practical work
+                and activities with other students. Students get
+                opportunities to learn and work together.
+            </p>
+
+            <div class="gallery">
+
+                <img
+                    src="">
+
+               
+            </div>
+
+            <h3 id="facilities">Facilities</h3>
+
+            <ul>
+                <li>Library and reading area</li>
+                <li>Computer laboratories</li>
+                <li>Sports and activity areas</li>
+                <li>Classrooms and learning spaces</li>
+            </ul>
+
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+
+            <h2>Contact and Information</h2>
+
+            <div class="contact-box">
+
+                <p>
+                    <b>College:</b>
+                    PVG's College of Engineering, Nashik
+                </p>
+
+                <p>
+                    <b>Location:</b>
+                    Nashik, Maharashtra, India
+                </p>
+
+                <p>
+                    For more information about admissions,
+                    courses and college details, visit the
+                    official website.
+                </p>
+
+                <a class="explore-link"
+                   href="https://www.pvgcoenashik.org/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Explore PVG Nashik
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>PVG College Nashik | WDW Practical</p>
+
+        <p>Website created for educational purpose</p>
+
+    </footer>
+
+</body>
+</html>
